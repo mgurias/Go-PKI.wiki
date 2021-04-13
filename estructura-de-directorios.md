@@ -1,5 +1,6 @@
 ## Crear estructura de directorios en Windows para proyecto en go
 
-Hola
+hola
 
-## Crear estructura de directorios en Windows para proyecto en go en GNU/Linux
+## Crear estructura de directorios en GNU/Linux para proyecto en go
+hola
