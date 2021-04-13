@@ -1,3 +1,5 @@
-# Crear estrucutra de directorios para proyectos en go
+## Crear estructura de directorios para proyectos en go
 
 Hola
+
+## En GNU/Linux
