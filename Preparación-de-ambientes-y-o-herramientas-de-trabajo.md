@@ -1,7 +1,7 @@
-[[Github]]
-
-[[VSCode]]
+[[github]]
 
 [[go]]
 
 [[postman]]
+
+[[vscode]]
