@@ -10,6 +10,8 @@
 
 [[instalar lenguaje go]]
 
+[[instalar y configurar mongodb]]
+
 [[instalar herramienta postman]]
 
 
