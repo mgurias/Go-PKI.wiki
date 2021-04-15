@@ -4,8 +4,12 @@
 
 [[crear repositorio en github]]
 
+[[instalar y configurar base de datos postgresq]]
+
+[[instalar y configurar docker y docker-compose]]
+
 [[instalar lenguaje go]]
 
 [[instalar herramienta postman]]
 
-[[instalar y configurar editor vscode]]
+
