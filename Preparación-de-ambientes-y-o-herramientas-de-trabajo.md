@@ -1,11 +1,11 @@
 [[agregar llave SSH a la cuenta de GitHub]]
 
-[[estructura de directorios]]
+[[crear estructura de directorios]]
 
-[[github]]
+[[crear repositorio en github]]
 
-[[go]]
+[[instalar lenguaje go]]
 
-[[postman]]
+[[instalar herramienta postman]]
 
-[[vscode]]
+[[instalar y configurar editor vscode]]
