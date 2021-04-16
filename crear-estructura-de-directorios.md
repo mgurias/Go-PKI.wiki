@@ -1,5 +1,6 @@
 # En GNU/Linux
-Verifir las variable $GOPATH y $GOROOT
+Verificar las variable $GOPATH y $GOROOT
+
 <code>
 echo $GOPATH
 /home/murias/go
