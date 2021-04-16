@@ -10,12 +10,30 @@ echo $GOROOT
 ```
 
 Crear directorio raiz para el proyecto Go-PKI
-<code>
-</code>
+```
+mkdir -p $GOPATH/src/github.com/mgurias/Go-PKI
 
+mgurias => usuario de Github
+Go-PKI => Nombre del repositorio de Github
+```
 
 
 Crear directorio raiz para el proyecto Go-PKI
+```
 
-<code>
-</code>
+```
+
+Crear directorio raiz para el proyecto Go-PKI
+```
+
+```
+
+Crear directorio raiz para el proyecto Go-PKI
+```
+
+```
+
+Crear directorio raiz para el proyecto Go-PKI
+```
+
+```
