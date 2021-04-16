@@ -41,11 +41,11 @@ mkdir $GOPATH/src/github.com/mgurias/Go-PKI/jwt
 mkdir $GOPATH/src/github.com/mgurias/Go-PKI/middlewares
 mkdir $GOPATH/src/github.com/mgurias/Go-PKI/models
 mkdir $GOPATH/src/github.com/mgurias/Go-PKI/routes
-mkdir $GOPATH/src/github.com/mgurias/Go-PKI/uploas
+mkdir $GOPATH/src/github.com/mgurias/Go-PKI/uploads
 mkdir $GOPATH/src/github.com/mgurias/Go-PKI/docs
 mkdir $GOPATH/src/github.com/mgurias/Go-PKI/tmp
 
-tree ../Go-PKI/
+ tree ../Go-PKI/
 ../Go-PKI/
 ├── database
 ├── docs
@@ -56,10 +56,9 @@ tree ../Go-PKI/
 ├── models
 ├── routes
 ├── tmp
-└── uploas
+└── uploads
 
 9 directories, 1 file
-
 ```
 Crear directorio raiz para el proyecto Go-PKI
 ```
