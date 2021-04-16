@@ -60,7 +60,32 @@ mkdir $GOPATH/src/github.com/mgurias/Go-PKI/tmp
 
 9 directories, 1 file
 ```
-Crear directorio raiz para el proyecto Go-PKI
+Crear y configurar archivo .gitignore
 ```
+# Binaries for programs and plugins on Windows
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+
+# macOS
+**/.DS_Store
+
+# Dev build
+build/
+tmp/
+
+# Test
+*.out
+
+# Environment variables
+.env
 
 ```
