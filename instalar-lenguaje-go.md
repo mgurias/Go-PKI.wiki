@@ -4,3 +4,5 @@ TODO: pasos de descarga del MSI
 ## Windows
 ## Mac
 ## Linux
+# Fuentes
+* Golang. (2021). Download and install. The Go Programming Language. https://golang.org/doc/install
