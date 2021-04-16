@@ -1,11 +1,14 @@
 # En GNU/Linux
-Verificar las variable $GOPATH y $GOROOT
+Verificar variable $GOPATH y $GOROOT
 ```
 echo $GOPATH
 /home/murias/go
 
 echo $GOROOT
 /usr/local/go
+
+$GOROOT => Apunta al directorio de instalación del lenguaje go
+$GOPATH => Apunta al directorio de trabajo personal y/o a las carpetas de proyectos
 ```
 Crear directorio raiz para el proyecto Go-PKI
 ```
@@ -17,10 +20,17 @@ Clonar repositorio Go-PKI
 ```
 cd $GOPATH/src/github.com/mgurias
 git clone https://github.com/mgurias/Go-PKI.git
+cd Go-PKI
 ```
+Inizializar la administración de módulos
+```
+go mod init Go-PKI
 
-Crear directorio raiz para el proyecto Go-PKI
-```
+tree ../Go-PKI/
+../Go-PKI/
+└── go.mod
+
+0 directories, 1 file
 
 ```
 
