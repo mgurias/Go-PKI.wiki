@@ -89,3 +89,14 @@ tmp/
 .env
 
 ```
+Subir a github
+```
+git add .
+git commit -m "First commit"
+git branch --unset-upstream
+
+git status
+git branch -M main
+git push -u origin main
+git push -u origin main
+```
