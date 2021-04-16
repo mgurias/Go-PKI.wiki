@@ -1,7 +1,8 @@
 # En GNU/Linux
 Verificar las variable $GOPATH y $GOROOT
 
-```echo $GOPATH
+```
+echo $GOPATH
 /home/murias/go
 
 echo $GOROOT
