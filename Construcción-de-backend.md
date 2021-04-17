@@ -1,2 +1,3 @@
 [[instalar paquetería]]
-[[habilitar generación automática de documentación con swagger]]
+
+[[habilitar generación automática de documentación de APIs con swagger]]
