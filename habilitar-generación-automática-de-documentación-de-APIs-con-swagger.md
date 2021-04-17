@@ -97,5 +97,5 @@ go run main.go
 ```
 Acceder a swagger
 ```
-https://www.soberkoder.com/swagger-go-api-swaggo/[http://localhost:8080/swagger/index.html
+http://localhost:8080/swagger/index.html
 ```
