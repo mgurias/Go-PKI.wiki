@@ -26,5 +26,7 @@ db.Users.drop()
 ```
 Aplicar migraciones a la base de datos
 ```
-migrate -path database/migration -database "mongodb+srv://USER:PASSWORD@training.kloxk.mongodb.net/DATABASE?retryWrites=true&w=majority" -verbose up
+migrate -path database/migrations -database "mongodb+srv://USER:PASSWORD@training.kloxk.mongodb.net/DATABASE?retryWrites=true&w=majority" -verbose up
+ migrate -path database/migrations -database "mongodb+srv://murias:pOE4APSA2I1SsVnY@training.kloxk.mongodb.net/twitter25?retryWrites=true&w=majority" force 1
+
 ```
