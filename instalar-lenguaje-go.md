@@ -19,6 +19,6 @@ En la página oficial de Go en la sección de descarga, se encuentra soporte a d
 `$ go version`  
 ## Posibles problemas
 Si su terminal no reconoce el comando `$ go version`, verificar que el path de donde se encuentre Go forme parte de la variable de entorno PATH.  
-Para saber como definir el GOPATH, seguir las instrucciones de esta [repositiorio](https://github.com/golang/go/wiki/SettingGOPATH).
+Para saber como definir el GOPATH, seguir las instrucciones de este [repositiorio](https://github.com/golang/go/wiki/SettingGOPATH).
 # Fuentes
 * Golang. (2021). Download and install. The Go Programming Language. https://golang.org/doc/install
