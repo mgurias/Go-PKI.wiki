@@ -37,13 +37,11 @@ Crear estructura de directorios dentro de Go-PKI
 ```
 mkdir $GOPATH/src/github.com/mgurias/Go-PKI/database
 mkdir $GOPATH/src/github.com/mgurias/Go-PKI/handlers
-mkdir $GOPATH/src/github.com/mgurias/Go-PKI/jwt
 mkdir $GOPATH/src/github.com/mgurias/Go-PKI/middlewares
 mkdir $GOPATH/src/github.com/mgurias/Go-PKI/models
 mkdir $GOPATH/src/github.com/mgurias/Go-PKI/routes
 mkdir $GOPATH/src/github.com/mgurias/Go-PKI/uploads
 mkdir $GOPATH/src/github.com/mgurias/Go-PKI/docs
-mkdir $GOPATH/src/github.com/mgurias/Go-PKI/tmp
 
  tree ../Go-PKI/
 ../Go-PKI/
