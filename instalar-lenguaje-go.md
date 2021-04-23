@@ -1,5 +1,5 @@
 # Descargar
-En la página oficial de Go en la sección de descarga, se encuentra soporte a distintos sistemas operativos (Windows, Mac, Linux, etc.), Descargar el archivo indicado para el sistema operativo que este usando.  
+En la página oficial de Go (https://golang.org/dl/) en la sección de descarga, se encuentra soporte a distintos sistemas operativos (Windows, Mac, Linux, etc.), Descargar el archivo indicado para el sistema operativo que este usando.  
 # Instalación
 ## Windows
 1. Después de descargar el instalador para windows y seguir las instrucciones que aparezcan en el mismo, Go se instalará en la carpeta "Archivos de Programa" o "Archivos de Programa (x86)".  
