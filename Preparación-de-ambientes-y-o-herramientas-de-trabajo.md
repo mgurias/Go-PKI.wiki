@@ -6,6 +6,8 @@
 
 [[crear repositorio en github]]
 
+[[descargar y ejecutar proyecto Go-PKI]]
+
 [[instalar y configurar base de datos postgresq]]
 
 [[instalar y configurar docker y docker-compose]]
