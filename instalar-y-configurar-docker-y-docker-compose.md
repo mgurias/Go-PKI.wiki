@@ -1,14 +1,14 @@
 # Instalación de Docker y Docker Compose
   
 ## Windows
-Docker Desktop ...
+TODO: mostrar pasos de la instalación de Docker Desktop ...
 ## Mac  
-Docker Desktop ...
+TODO: mostrar pasos de la instalación de Docker Desktop ...
 ## Linux 
-Docker Engine, considerar agregar docker al grupo de sudoers
+TODO: mostrar pasos de la instalación de Docker Engine, considerar agregar docker al grupo de sudoers
 ### Ubuntu
-Usando apt get install
+TODO: usar apt get install
 ### Manjaro / Arch Linux
-Usando pacman -S docker
+TODO: usar pacman -S docker
 # Recursos
 [Instalar Docker en Manjaro](https://linuxconfig.org/manjaro-linux-docker-installation)
