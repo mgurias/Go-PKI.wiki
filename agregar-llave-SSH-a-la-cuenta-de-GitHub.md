@@ -25,4 +25,5 @@ The key's randomart image is:
 ```
 
 Verificar la existencia de las llaves
-`val "$(ssh-agent -s)"`
+
+```val "$(ssh-agent -s)"```
