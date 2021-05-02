@@ -26,4 +26,22 @@ The key's randomart image is:
 
 Verificar la existencia de las llaves
 
-```val "$(ssh-agent -s)"```
+```val "$(ssh-agent -s)"
+Agent pid 16287
+```
+
+Agregar la llave privada geneada al agente ssh-agent
+
+```ssh-add ~/.ssh/id_ed25519```
+
+Instalar el cliente para copiar el contnido de la llave privada al clipboard
+```
+sudo apt-get update
+sudo apt-get install xclip
+xclip -selection clipboard < ~/.ssh/id_ed25519.pub
+```
+
+Acceder a la cuenta Github, Seleccionar "settings" en el menú que aprece al sellecionar la imagen del perfil.
+Seleccionar la opción SSH and GPC Keys
+Seleccionar el botón "New SSH Key
+Asignar "SSH Key" en el título y pegue el contenido almacenado en el clipboard.
