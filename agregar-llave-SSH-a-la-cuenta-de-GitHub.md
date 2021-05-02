@@ -42,6 +42,9 @@ xclip -selection clipboard < ~/.ssh/id_ed25519.pub
 ```
 
 Acceder a la cuenta Github, Seleccionar "settings" en el menú que aprece al sellecionar la imagen del perfil.
+
 Seleccionar la opción SSH and GPC Keys
+
 Seleccionar el botón "New SSH Key
+
 Asignar "SSH Key" en el título y pegue el contenido almacenado en el clipboard.
