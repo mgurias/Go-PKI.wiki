@@ -24,4 +24,5 @@ The key's randomart image is:
 +----[SHA256]-----+
 ```
 
-
+Verificar la existencia de las llaves
+`val "$(ssh-agent -s)"`
