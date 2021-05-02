@@ -1,5 +1,5 @@
 Generar la llave con base en el correo 
-`ssh-keygen -t ed25519 -C maria.uc@chihuahua2.tecnm.mx
+```ssh-keygen -t ed25519 -C maria.uc@chihuahua2.tecnm.mx
 
  ssh-keygen -t ed25519 -C maria.uc@chihuahua2.tecnm.mx
 Generating public/private ed25519 key pair.
@@ -22,6 +22,6 @@ The key's randomart image is:
 | .o.*.E= o       |
 |.....o. +        |
 +----[SHA256]-----+
-`
+```
 
 
