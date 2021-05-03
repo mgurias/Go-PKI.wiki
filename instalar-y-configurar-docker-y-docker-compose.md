@@ -8,5 +8,7 @@ Por último, se puede usar [Docker Desktop](https://linuxhint.com/install_ubuntu
 Para Mac se tiene que instalar [Docker Desktop](https://docs.docker.com/docker-for-mac/install/).  
 ## Linux 
 Se tiene que instalar [Docker Engine](https://docs.docker.com/engine/install/) y después [Docker Compose](https://docs.docker.com/compose/install/).
-## Nota  
+## Verificación
+Abrir la terminal y correr el comando `$ docker info`, asegurarse de que muestre información y no algún mensaje de error.
+### Nota  
 Docker Desktop ya tiene incluido Docker Compose.
